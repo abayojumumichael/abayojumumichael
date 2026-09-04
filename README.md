@@ -9,9 +9,7 @@
   
 - 💪 I also enjoy playing sports (mainly football) and going to the gym 
 
-- 🚀 I recently interned at [Jenzy](https://jenzy.com/) and I'm currently interning at [Scotiabank](https://www.gbm.scotiabank.com/en.html)
-  
-- 🏗️ I might be programming while you're reading
+- 🚀 I've previously interned at [Jenzy](https://jenzy.com/) and at [Scotiabank](https://www.gbm.scotiabank.com/en.html)
   
 - 📧 How to reach me **abayojumumichael@gmail.com**  
 
